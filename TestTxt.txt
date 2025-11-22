@@ -1,0 +1,1 @@
+Hello! Today, we're going to study how to use Git. 
